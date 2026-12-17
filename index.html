@@ -1,86 +1,202 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>G-Type Documentation</title>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f6f8;
-            text-align: center;
-            padding: 40px 20px;
-            color: #333;
-        }
+<title>G-Type Documentation | SGB-SMIT</title>
 
-        .container {
-            max-width: 450px;
-            margin: 50px auto;
-            background: white;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-        }
+<style>
 
-        h1 {
-            font-size: 26px;
-            margin-bottom: 10px;
-        }
+:root {
+    --sgb-blue: #004899;
+    --sgb-orange: #EB6209;
+    --sgb-white: #FFFFFF;
+    --sgb-black: #000000;
+}
 
-        p {
-            color: #666;
-            margin-bottom: 30px;
-        }
+* {
+    box-sizing: border-box;
+}
 
-        .button {
-            display: block;
-            padding: 16px;
-            margin: 15px 0;
-            background-color: #0066cc;
-            color: white;
-            text-decoration: none;
-            border-radius: 8px;
-            font-size: 18px;
-            font-weight: bold;
-        }
+body {
+    margin: 0;
+    background: var(--sgb-white);
+    color: var(--sgb-black);
+    font-family: "Source Sans Pro", Arial, sans-serif;
+}
 
-        .button:hover {
-            background-color: #004c99;
-        }
+/* HEADER */
 
-        .secondary {
-            background-color: #555;
-        }
+header {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 30px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
 
-        .secondary:hover {
-            background-color: #333;
-        }
-    </style>
+.logo {
+    width: 200px;
+    max-width: 45%;
+    height: auto;
+}
+
+/* MAIN */
+
+main {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 0 30px;
+}
+
+h1 {
+    font-family: "Cervo", Arial, sans-serif;
+    font-size: 36px;
+    font-weight: 500;
+    color: var(--sgb-blue);
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.accent {
+    width: 75px;
+    height: 5px;
+    background: var(--sgb-orange);
+    margin-bottom: 40px;
+}
+
+/* DOCUMENT BUTTONS */
+
+.document-link {
+    display: block;
+    background: var(--sgb-blue);
+    color: var(--sgb-white);
+    text-decoration: none;
+    padding: 22px 25px;
+    margin-bottom: 18px;
+    font-size: 19px;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.document-link:hover,
+.document-link:focus-visible {
+    background: #003571;
+}
+
+.folder-link {
+    display: block;
+    margin-top: 30px;
+    color: var(--sgb-blue);
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.folder-link:hover,
+.folder-link:focus-visible {
+    color: #003571;
+}
+
+/* FOOTER */
+
+footer {
+    max-width: 1100px;
+    margin: 90px auto 0;
+    padding: 25px 30px;
+    border-top: 2px solid var(--sgb-orange);
+    font-size: 13px;
+    color: var(--sgb-blue);
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px;
+    }
+
+    .logo {
+        width: 160px;
+    }
+
+    main {
+        margin: 40px auto;
+        padding: 0 22px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .document-link {
+        padding: 20px;
+        font-size: 18px;
+    }
+
+    footer {
+        margin-top: 65px;
+    }
+}
+
+</style>
 </head>
 
 <body>
-    <div class="container">
 
-        <h1>G-Type Documentation</h1>
+<header>
+    <img
+        src="sgb-logo.png"
+        alt="SGB-SMIT Group"
+        class="logo">
+</header>
 
-        <p>Select the document you want to open:</p>
+<main>
 
-        <a class="button"
-           href="https://drive.google.com/file/d/1xpt8x2uTBQ8z0gmRKpnQkZDEe0FT0tpa/view?usp=sharing">
-            Fan Control Logic
-        </a>
+    <h1>G-Type Documentation</h1>
 
-        <a class="button"
-           href="https://drive.google.com/file/d/17b8NxvcyE6pEbYMuhEabVmLF9NK077IP/view?usp=sharing">
-            Operation Manual
-        </a>
+    <p class="subtitle">
+        Transformer Technical Documentation
+    </p>
 
-        <a class="button secondary"
-           href="https://drive.google.com/drive/folders/1fyqTNPEbgaFPiJZe6pEhpxayfsE3ZZ8-?usp=sharing">
-            Open Documentation Folder
-        </a>
+    <div class="accent"></div>
 
-    </div>
+    <a class="document-link"
+       href="https://drive.google.com/file/d/1xpt8x2uTBQ8z0gmRKpnQkZDEe0FT0tpa/view?usp=sharing">
+
+        Fan Control Logic
+
+    </a>
+
+    <a class="document-link"
+       href="https://drive.google.com/file/d/17b8NxvcyE6pEbYMuhEabVmLF9NK077IP/view?usp=sharing">
+
+        Operation Manual
+
+    </a>
+
+    <a class="folder-link"
+       href="https://drive.google.com/drive/folders/1fyqTNPEbgaFPiJZe6pEhpxayfsE3ZZ8-?usp=sharing">
+
+        View all documentation →
+
+    </a>
+
+</main>
+
+<footer>
+    SGB-SMIT Group
+</footer>
+
 </body>
 </html>
